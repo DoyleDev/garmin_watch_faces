@@ -1,0 +1,7 @@
+<properties>
+    <property id="DayStart" type="number">6</property>
+    <property id="NightStart" type="number">18</property>
+    <property id="Animate" type="boolean">true</property>
+    <property id="ShowMetrics" type="boolean">true</property>
+    <property id="ShowCalories" type="boolean">false</property>
+</properties>
