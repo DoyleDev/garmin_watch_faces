@@ -106,13 +106,15 @@ function unlit() {
 }
 async function tube(n) {
   const d=wires[n];
+  // Keep the cathode centered between the glass shoulders and the socket.
+  const transform='translate(46 72.5) scale(1.41 1.39) translate(-22 -41)';
   const layer=async (c,w,a,b=0)=>{
-    let s=svg(92,148,`<path d="${d}" transform="translate(16.3 18.6) scale(1.35)" stroke="${c}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round" fill="none" opacity="${a}"/>`,3);
+    let s=svg(92,148,`<path d="${d}" transform="${transform}" stroke="${c}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round" fill="none" opacity="${a}"/>`,3);
     if(b) s=s.blur(b*3);
     return {input:await s.png().toBuffer(),blend:'screen'};
   };
   const layers=await Promise.all([layer('#f72902',14,.78,10),layer('#ff3300',8,.95,4),
-    layer('#ff4e03',5.7,1,1.6),layer('#ff8a00',4.5,1),layer('#ffda50',2.2,1)]);
+    layer('#ff4e03',6.3,1,1.6),layer('#ff8a00',5.4,1),layer('#ffda50',2.95,1)]);
   const frame=await svg(92,148,unlit(),3).composite(layers).png().toBuffer();
   const screen=await svg(92,148,defs+('<g opacity=".38">'+rect(7,5,78,136,22,'url(#mesh)')+'</g>'),3).png().toBuffer();
   const masked=await sharp(frame).composite([{input:screen,blend:'multiply'}]).png().toBuffer();
