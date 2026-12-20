@@ -1,0 +1,96 @@
+<drawables>
+    <bitmap id="Dawn" filename="Dawn.png" dithering="none"/>
+    <bitmap id="Day" filename="Day.png" dithering="none"/>
+    <bitmap id="Dusk" filename="Dusk.png" dithering="none"/>
+    <bitmap id="Night" filename="Night.png" dithering="none"/>
+    <bitmap id="Bike0" filename="Bike0.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Lamp0" filename="Lamp0.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Bike1" filename="Bike1.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Lamp1" filename="Lamp1.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Bike2" filename="Bike2.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Lamp2" filename="Lamp2.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Bike3" filename="Bike3.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Lamp3" filename="Lamp3.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Bike4" filename="Bike4.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Lamp4" filename="Lamp4.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Bike5" filename="Bike5.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Lamp5" filename="Lamp5.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Bike6" filename="Bike6.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Lamp6" filename="Lamp6.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Bike7" filename="Bike7.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Lamp7" filename="Lamp7.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Bike8" filename="Bike8.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Lamp8" filename="Lamp8.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Bike9" filename="Bike9.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Lamp9" filename="Lamp9.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Bike10" filename="Bike10.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Lamp10" filename="Lamp10.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Bike11" filename="Bike11.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Lamp11" filename="Lamp11.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Bike12" filename="Bike12.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Lamp12" filename="Lamp12.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Bike13" filename="Bike13.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Lamp13" filename="Lamp13.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Bike14" filename="Bike14.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Lamp14" filename="Lamp14.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Bike15" filename="Bike15.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Lamp15" filename="Lamp15.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Bike16" filename="Bike16.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Lamp16" filename="Lamp16.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Bike17" filename="Bike17.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Lamp17" filename="Lamp17.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Bike18" filename="Bike18.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Lamp18" filename="Lamp18.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Bike19" filename="Bike19.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Lamp19" filename="Lamp19.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Bike20" filename="Bike20.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Lamp20" filename="Lamp20.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Bike21" filename="Bike21.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Lamp21" filename="Lamp21.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Bike22" filename="Bike22.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Lamp22" filename="Lamp22.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Bike23" filename="Bike23.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Lamp23" filename="Lamp23.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Bike24" filename="Bike24.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Lamp24" filename="Lamp24.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Time0" filename="Time0.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Time1" filename="Time1.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Time2" filename="Time2.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Time3" filename="Time3.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Time4" filename="Time4.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Time5" filename="Time5.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Time6" filename="Time6.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Time7" filename="Time7.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Time8" filename="Time8.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Time9" filename="Time9.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Time10" filename="Time10.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Dim0" filename="Dim0.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Dim1" filename="Dim1.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Dim2" filename="Dim2.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Dim3" filename="Dim3.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Dim4" filename="Dim4.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Dim5" filename="Dim5.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Dim6" filename="Dim6.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Dim7" filename="Dim7.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Dim8" filename="Dim8.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Dim9" filename="Dim9.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Dim10" filename="Dim10.png" dithering="none" packingFormat="png"/>
+    <bitmap id="Text0" filename="Text0.png" dithering="none"/>
+    <bitmap id="Text1" filename="Text1.png" dithering="none"/>
+    <bitmap id="Text2" filename="Text2.png" dithering="none"/>
+    <bitmap id="Text3" filename="Text3.png" dithering="none"/>
+    <bitmap id="Text4" filename="Text4.png" dithering="none"/>
+    <bitmap id="Text5" filename="Text5.png" dithering="none"/>
+    <bitmap id="Text6" filename="Text6.png" dithering="none"/>
+    <bitmap id="Text7" filename="Text7.png" dithering="none"/>
+    <bitmap id="Text8" filename="Text8.png" dithering="none"/>
+    <bitmap id="Text9" filename="Text9.png" dithering="none"/>
+    <bitmap id="Text10" filename="Text10.png" dithering="none"/>
+    <bitmap id="Text11" filename="Text11.png" dithering="none"/>
+    <bitmap id="Text12" filename="Text12.png" dithering="none"/>
+    <bitmap id="Text13" filename="Text13.png" dithering="none"/>
+    <bitmap id="Temp" filename="Temp.png" dithering="none"/>
+    <bitmap id="Cal" filename="Cal.png" dithering="none"/>
+    <bitmap id="Battery" filename="Battery.png" dithering="none"/>
+    <bitmap id="LauncherIcon" filename="LauncherIcon.png" dithering="none"/>
+</drawables>
