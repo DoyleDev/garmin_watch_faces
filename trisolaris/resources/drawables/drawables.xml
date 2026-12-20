@@ -1,0 +1,18 @@
+<drawables>
+    <bitmap id="Chart" filename="Chart.png" packingFormat="png" dithering="none"/>
+    <bitmap id="Alpha" filename="Alpha.png" packingFormat="png" dithering="none"/>
+    <bitmap id="Beta" filename="Beta.png" packingFormat="png" dithering="none"/>
+    <bitmap id="Gamma" filename="Gamma.png" packingFormat="png" dithering="none"/>
+    <bitmap id="Planet" filename="Planet.png" packingFormat="png" dithering="none"/>
+    <bitmap id="Time" filename="Time.png" packingFormat="png" dithering="none"/>
+    <bitmap id="Timer" filename="Timer.png" packingFormat="png" dithering="none"/>
+    <bitmap id="Small" filename="Small.png" packingFormat="png" dithering="none"/>
+    <bitmap id="Dim" filename="Dim.png" packingFormat="png" dithering="none"/>
+    <bitmap id="Marker0" filename="Marker0.png" packingFormat="png" dithering="none"/>
+    <bitmap id="Marker1" filename="Marker1.png" packingFormat="png" dithering="none"/>
+    <bitmap id="Marker2" filename="Marker2.png" packingFormat="png" dithering="none"/>
+    <bitmap id="Marker3" filename="Marker3.png" packingFormat="png" dithering="none"/>
+    <bitmap id="Stable" filename="Stable.png" packingFormat="png" dithering="none"/>
+    <bitmap id="Chaotic" filename="Chaotic.png" packingFormat="png" dithering="none"/>
+    <bitmap id="LauncherIcon" filename="LauncherIcon.png" packingFormat="png" dithering="none"/>
+</drawables>
