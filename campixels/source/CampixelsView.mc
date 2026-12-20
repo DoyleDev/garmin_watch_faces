@@ -17,6 +17,7 @@ function displayHour(hour as Number, military as Boolean) as Number {
 }
 
 class CampixelsView extends WatchUi.WatchFace {
+    private var _painted as Boolean;
     private var _showMetrics as Boolean = true;
     private var _metrics as CampMetrics?;
     private var _sleeping as Boolean = false;
@@ -31,6 +32,7 @@ class CampixelsView extends WatchUi.WatchFace {
 
     function initialize() {
         WatchFace.initialize();
+        _painted = Rez.Strings has :PaintedName;
         readSettings();
     }
 
@@ -84,7 +86,13 @@ class CampixelsView extends WatchUi.WatchFace {
             }
         }
         var size = dc.getWidth();
-        dc.drawBitmap(size * 68 / 130, size * (_showMetrics ? 64 : 76) / 130, _fire[second % _fire.size()]);
+        var frame = _fire[second % _fire.size()];
+        if (_painted) {
+            // Painted scenes keep the stone ring in place when metrics are hidden.
+            dc.drawBitmap(day ? 268 : 269, 262, frame);
+        } else {
+            dc.drawBitmap(size * 68 / 130, size * (_showMetrics ? 64 : 76) / 130, frame);
+        }
     }
 
     private function drawClock(dc as Dc, hour as Number, minute as Number) as Void {
@@ -97,7 +105,7 @@ class CampixelsView extends WatchUi.WatchFace {
         var colon = _digits[10];
         var width = (leading ? 4 : 3) * step + colon.getWidth();
         var x = (size - width) / 2;
-        var y = size * 23 / 130;
+        var y = _painted ? 74 : size * 23 / 130;
         if (_dim) {
             // Two disjoint bands keep even unchanging hours off the same pixels.
             var shift = size * 10 / 130;
@@ -128,7 +136,7 @@ class CampixelsView extends WatchUi.WatchFace {
         } else {
             drawScene(dc, now.hour, now.sec);
             if (_showMetrics) {
-                if (_metrics == null) { _metrics = new CampMetrics(); }
+                if (_metrics == null) { _metrics = new CampMetrics(_painted); }
                 (_metrics as CampMetrics).draw(dc, now.min);
             }
         }

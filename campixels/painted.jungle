@@ -1,0 +1,4 @@
+project.manifest = painted/manifest.xml
+project.typecheck = strict
+fenix847mm.sourcePath = source
+fenix847mm.resourcePath = resources-fenix847mm/fonts;painted/resources

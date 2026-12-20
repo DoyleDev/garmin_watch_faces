@@ -21,20 +21,24 @@ function metricTemperature(value as Numeric?, fahrenheit as Boolean) as String {
 }
 
 class CampMetrics {
+    private var _painted as Boolean;
     private var _font as FontType;
     private var _showCalories as Boolean;
     private var _temp as BitmapType;
     private var _battery as BitmapType;
-    private var _boot as BitmapType;
+    private var _boot as BitmapType?;
     private var _flame as BitmapType?;
     private var _lastMinute as Number = -1;
     private var _values as Array<String> = [];
 
-    function initialize() {
-        _showCalories = Properties.getValue("ShowCalories") as Boolean;
+    function initialize(painted as Boolean) {
+        _painted = painted;
+        _showCalories = painted || (Properties.getValue("ShowCalories") as Boolean);
         _temp = WatchUi.loadResource(Rez.Drawables.Thermometer) as BitmapType;
         _battery = WatchUi.loadResource(Rez.Drawables.Battery) as BitmapType;
-        _boot = WatchUi.loadResource(Rez.Drawables.Boot) as BitmapType;
+        if (!painted) {
+            _boot = WatchUi.loadResource(Rez.Drawables.Boot) as BitmapType;
+        }
         if (_showCalories) {
             _flame = WatchUi.loadResource(Rez.Drawables.Calories) as BitmapType;
         }
@@ -50,7 +54,7 @@ class CampMetrics {
             metricTemperature(weather == null ? null : weather.temperature, imperial),
             metricCount(info.calories),
             Math.round(battery).toNumber().toString() + "%",
-            metricCount(info.steps)
+            _painted ? "" : metricCount(info.steps)
         ];
     }
 
@@ -61,15 +65,19 @@ class CampMetrics {
         }
         // Coordinates use the artwork's 130-pixel design grid.
         dc.setColor(dc.getWidth() == 260 ? 0xaaffaa : 0xacf791, Graphics.COLOR_TRANSPARENT);
-        if (_showCalories) {
+        if (_painted) {
+            drawValue(dc, 23, 105, _temp, 7, _values[0]);
+            drawValue(dc, 82, 105, _battery, 11, _values[2]);
+            drawValue(dc, null, 114, _flame as BitmapType, 9, _values[1]);
+        } else if (_showCalories) {
             drawValue(dc, 16, 98, _temp, 7, _values[0]);
             drawValue(dc, 25, 107, _flame as BitmapType, 9, _values[1]);
             drawValue(dc, 82, 98, _battery, 11, _values[2]);
-            drawValue(dc, dc.getWidth() == 260 ? 72 : 73, 107, _boot, 10, _values[3]);
+            drawValue(dc, dc.getWidth() == 260 ? 72 : 73, 107, _boot as BitmapType, 10, _values[3]);
         } else {
             drawValue(dc, 19, 101, _temp, 7, _values[0]);
             drawValue(dc, dc.getWidth() == 260 ? 81 : 84, 101, _battery, 11, _values[2]);
-            drawValue(dc, null, 111, _boot, 10, _values[3]);
+            drawValue(dc, null, 111, _boot as BitmapType, 10, _values[3]);
         }
     }
 

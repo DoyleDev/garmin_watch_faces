@@ -1,0 +1,37 @@
+<drawables>
+    <bitmap id="Thermometer" filename="Thermometer.png" dithering="none" />
+    <bitmap id="Calories" filename="Calories.png" dithering="none" />
+    <bitmap id="Battery" filename="Battery.png" dithering="none" />
+    <bitmap id="Boot" filename="../../resources-fenix847mm/drawables/Boot.png" dithering="none" />
+    <bitmap id="Day" filename="Day.png" dithering="none" />
+    <bitmap id="DayCamp" filename="Day.png" dithering="none" />
+    <bitmap id="Night" filename="Night.png" dithering="none" />
+    <bitmap id="NightCamp" filename="Night.png" dithering="none" />
+    <bitmap id="Fire0" filename="Fire0.png" dithering="none" />
+    <bitmap id="Fire1" filename="Fire1.png" dithering="none" />
+    <bitmap id="Fire2" filename="Fire2.png" dithering="none" />
+    <bitmap id="Fire3" filename="Fire3.png" dithering="none" />
+    <bitmap id="Digit0" filename="Digit0.png" dithering="none" />
+    <bitmap id="Dim0" filename="../../resources-fenix847mm/drawables/Dim0.png" dithering="none" />
+    <bitmap id="Digit1" filename="Digit1.png" dithering="none" />
+    <bitmap id="Dim1" filename="../../resources-fenix847mm/drawables/Dim1.png" dithering="none" />
+    <bitmap id="Digit2" filename="Digit2.png" dithering="none" />
+    <bitmap id="Dim2" filename="../../resources-fenix847mm/drawables/Dim2.png" dithering="none" />
+    <bitmap id="Digit3" filename="Digit3.png" dithering="none" />
+    <bitmap id="Dim3" filename="../../resources-fenix847mm/drawables/Dim3.png" dithering="none" />
+    <bitmap id="Digit4" filename="Digit4.png" dithering="none" />
+    <bitmap id="Dim4" filename="../../resources-fenix847mm/drawables/Dim4.png" dithering="none" />
+    <bitmap id="Digit5" filename="Digit5.png" dithering="none" />
+    <bitmap id="Dim5" filename="../../resources-fenix847mm/drawables/Dim5.png" dithering="none" />
+    <bitmap id="Digit6" filename="Digit6.png" dithering="none" />
+    <bitmap id="Dim6" filename="../../resources-fenix847mm/drawables/Dim6.png" dithering="none" />
+    <bitmap id="Digit7" filename="Digit7.png" dithering="none" />
+    <bitmap id="Dim7" filename="../../resources-fenix847mm/drawables/Dim7.png" dithering="none" />
+    <bitmap id="Digit8" filename="Digit8.png" dithering="none" />
+    <bitmap id="Dim8" filename="../../resources-fenix847mm/drawables/Dim8.png" dithering="none" />
+    <bitmap id="Digit9" filename="Digit9.png" dithering="none" />
+    <bitmap id="Dim9" filename="../../resources-fenix847mm/drawables/Dim9.png" dithering="none" />
+    <bitmap id="Digit10" filename="Digit10.png" dithering="none" />
+    <bitmap id="Dim10" filename="../../resources-fenix847mm/drawables/Dim10.png" dithering="none" />
+    <bitmap id="LauncherIcon" filename="LauncherIcon.png" dithering="none" />
+</drawables>
