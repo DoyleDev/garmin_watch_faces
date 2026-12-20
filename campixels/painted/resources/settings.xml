@@ -1,0 +1,14 @@
+<settings>
+    <setting propertyKey="@Properties.DayStart" title="@Strings.DayStart">
+        <settingConfig type="numeric" min="0" max="23" required="true"/>
+    </setting>
+    <setting propertyKey="@Properties.NightStart" title="@Strings.NightStart">
+        <settingConfig type="numeric" min="0" max="23" required="true"/>
+    </setting>
+    <setting propertyKey="@Properties.Animate" title="@Strings.Animate">
+        <settingConfig type="boolean"/>
+    </setting>
+    <setting propertyKey="@Properties.ShowMetrics" title="@Strings.ShowMetrics">
+        <settingConfig type="boolean"/>
+    </setting>
+</settings>

@@ -1,0 +1,7 @@
+<strings>
+    <string id="PaintedName">Campixels Painted</string>
+    <string id="DayStart">Blue sky starts at hour (0–23)</string>
+    <string id="NightStart">Black sky starts at hour (0–23)</string>
+    <string id="Animate">Animate fire while awake</string>
+    <string id="ShowMetrics">Show metrics in the bushes</string>
+</strings>
