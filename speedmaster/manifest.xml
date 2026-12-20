@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<iq:manifest version="3" xmlns:iq="http://www.garmin.com/xml/connectiq">
+    <iq:application id="cf1202aac6644d4d8a17d7fd4c3a0c16" type="watchface"
+        name="@Strings.AppName" entry="SpeedmasterApp" launcherIcon="@Drawables.LauncherIcon"
+        minApiLevel="5.0.0" version="1.0.0">
+        <iq:products>
+            <iq:product id="fenix847mm"/>
+        </iq:products>
+        <iq:permissions/>
+        <iq:languages>
+            <iq:language>eng</iq:language>
+        </iq:languages>
+        <iq:barrels/>
+    </iq:application>
+</iq:manifest>
