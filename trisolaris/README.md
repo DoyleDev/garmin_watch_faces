@@ -8,22 +8,22 @@ An unofficial watch face inspired by *The Three-Body Problem*, built for the 454
 
 ## Reading the sky
 
-The gold sun completes an orbit in six hours, the red sun in twelve and the blue sun in four. The little copper planet makes a lap each minute and sometimes passes behind a sun. Local time sets all four positions, so waking the screen immediately restores the scene.
+The Red Coast radar shows three suns moving along sections of the plotted tracks. Gold repeats every six hours, red every twelve and orange every four. The small blue planet circles the center once a minute. Local time sets all four positions, so waking the screen immediately restores the scene. The alignment in the preview occurs at 10:38:42.
 
-These are stylized elliptical paths. The blue sun gains 60 degrees of orbital phase per hour on the red sun. When the difference is between 90 and 270 degrees the face shows **Chaotic Era** in amber. **Stable Era** appears in blue for the other half of the cycle. The countdown marks the next switch, starting at 1:45 AM and repeating every three hours in local time. Each segment above the era label represents ten minutes remaining.
+The countdown runs to the next change between **Stable Era** and **Chaotic Era**, starting at 1:45 AM and repeating every three hours in local time. Four hour digits keep the countdown aligned as the seconds change. The top gauge, divergence and Lyapunov text are fictional indicators that switch with the era. The Red Coast coordinates and distance are fixed artwork.
 
 ## Display and readings
 
-The clock follows the watch’s 12/24-hour setting and shows seconds, weekday, date, battery percentage and Garmin’s battery estimate in days when available. Always-on mode uses a dim clock on black, alternating between two rows each minute.
+The clock follows the watch’s 12/24-hour setting and shows seconds below the weekday and date. Always-on mode uses a dim hour and minute display on black, alternating between two rows each minute.
 
-| Edge | Value | Arc scale |
+| Edge | Value | Scale or unit |
 | --- | --- | --- |
-| Upper left | Heart rate | 0–200 bpm |
-| Lower left | Steps | Daily goal, or 10,000 if unavailable |
-| Upper right | Weather temperature | −20 to 40 °C |
-| Lower right | Altitude | 0–4,000 m |
+| Left | Steps | Arc shows progress to the daily goal, or 10,000 if unavailable |
+| Right | Heart rate | Arc spans 0–200 bpm |
+| Lower left | Sea-level pressure | hPa |
+| Lower right | Altitude | Meters or feet per device settings |
 
-The face uses device units for the readings. It checks heart rate every five seconds while awake and refreshes the other readings each minute or on wake. Missing data shows dashes. The only requested permission is `ComplicationSubscriber` for heart rate and altitude.
+The face checks heart rate every five seconds while awake and refreshes the other readings each minute or on wake. Missing data shows dashes. The only requested permission is `ComplicationSubscriber` for heart rate, pressure and altitude.
 
 ## Build and test
 
@@ -43,7 +43,7 @@ To sideload, copy `bin/TRISOL.prg` into `GARMIN/APPS`, disconnect safely, then s
 
 ## Rebuild the artwork
 
-The watch assets are checked in. The generator uses Node.js, Sharp, DIN Alternate, Arial Narrow and Hiragino Sans GB. The preview uses sample values and approximates the device’s radial text.
+The watch assets are checked in. The generator uses Node.js, Sharp, DIN Alternate, Arial Narrow and Hiragino Sans GB. The preview uses sample values and approximates the device’s radial text and date font.
 
 ```sh
 npm install --no-save --no-package-lock sharp@0.35.6

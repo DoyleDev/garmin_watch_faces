@@ -1,6 +1,6 @@
 const sharp = require('sharp');
 const assert = require('node:assert/strict');
-const {preview,phase,position,radii,sets} = require('./art.cjs');
+const {preview,phase,position,radii,sets,epoch} = require('./art.cjs');
 
 async function check(){
   let closest=Infinity, switches=0;
@@ -14,8 +14,7 @@ async function check(){
     const points=radii.map((r,i)=>position(i,t));
     for(const [i,[x,y]] of points.entries()){
       const r=radii[i];
-      assert(y-r>145 && y+r<318 && Math.hypot(x-227,y-227)+r<181);
-      if(i===3)continue; // The planet passes behind the suns.
+      assert(y-r>104 && y+r<275 && Math.hypot(x-227,y-227)+r<190);
       for(let j=0;j<i;j++){
         const [u,v]=points[j];
         const gap=Math.hypot(u-x,v-y)-r-radii[j];
@@ -43,7 +42,7 @@ async function movie(){
   // the planet, which would otherwise always appear at the same phase.
   const frames=[];
   for(let i=0;i<144;i++){
-    const t=(10*3600+12*60+i*300+(38+5*i)%60)%43200;
+    const t=(epoch-epoch%60+i*300+(epoch+5*i)%60)%43200;
     frames.push(await sharp(await preview(t)).flatten({background:'#000'}).raw().toBuffer());
   }
   await sharp(Buffer.concat(frames),{raw:{width:454,height:454*frames.length,pageHeight:454,channels:3}})
